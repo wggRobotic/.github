@@ -8,16 +8,15 @@ We design, build and program our own mobile robots and compete in the **RoboCup 
 
 For full documentation, please visit our  **[WGG Robotics Documentation Wiki](https://github.com/wggRobotic/team-docs/wiki).**
 
-For more information about the team and background insights, check out our Instagram account: https://www.instagram.com/wgg_robotic/
+For more information about the team and background insights, check out our Instagram account: https://www.instagram.com/wgg_robotic/ or our LinkedIN account: https://www.linkedin.com/company/115838382/
 
 ## Who we are
 
 - **Team name:** WGG Robotics  
 - **School:** Willibald-Gluck-Gymnasium Neumarkt, Bavaria, Germany  
 - **Focus:** Rescue robotics, autonomous navigation, rovers, quadrupeds & crawlers  
-- **Members:** motivated students from 12th grade
-- **Mentors:** teachers and external partners supporting hardware, software & project work
-
+- **Members:** students of all grade levels, from beginners to experienced developers, working together across project teams
+- **Mentors:** teachers and external partners from universities and industry, supporting hardware, software and project work
 
 We mainly work in our school’s **Makerspace**, using 3D printers, electronics and CAD/simulation tools to prototype and improve our robots.
 More background [About WGG Robotics](https://github.com/wggRobotic/Team-Docs/wiki/1.-About-WGG-Robotics)
@@ -25,18 +24,23 @@ More background [About WGG Robotics](https://github.com/wggRobotic/Team-Docs/wik
 
 
 # Our Robots
+Our current projects: 
 
+- **[QUAC - Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)** <br>
+  Quac (Quad-Wheel All-Terrain Crawler) is our all-terrain robot platform for the RoboCup RMRC league. We participated with this robot at **RoboCup 2026 Incheon**.
+
+- **[Pluto - Rescue Quadruped](LINK)** <br>
+  Pluto is our new quadruped robot for rescue scenarios, developed as part of the **Vision-Ing21** student engineering competition 2026/2027. Drawing on the experience gained with Idefix, we are comparing two joint drive concepts (gear actuator and capstan drive) and two control approaches: reinforcement learning in NVIDIA Isaac Sim and model predictive control (MPC). In the long term, Pluto is intended for use in RoboCup Rescue.
+
+- **[Open Duck Mini - Bipedal Robot](LINK)** <br>
+  We are building our own version of the open-source [Open Duck Mini](https://github.com/apirrone/Open_Duck_Mini), a small bipedal robot inspired by Disney's BDX droids. The project is a hands-on introduction to legged locomotion, servo control and walking policies trained with reinforcement learning, which makes it a great starting point for new team members.
+
+  
 <img width="60%" src="https://github.com/user-attachments/assets/eabf349b-0abf-4c07-9f11-6a9416868937" />
 
 <img width="100%" src="https://github.com/user-attachments/assets/a2da6082-a940-4a21-82be-dac9989af3e5" />
 
-Our current projects: 
 
-- **[QUAC - Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)** <br>
-  Quac (Quad-Wheel All-Terrain Crawler) is our new all-terrain robot platform for the RoboCup RMRC league. We participate with tis robot at **RoboCup 2026 Incheon**.
-
-- **[Idefix – Quadruped Robo Dog](https://github.com/wggRobotic/Team-Docs/wiki/5.-Idefix-%E2%80%93-Quadruped-Robo-Dog)**  
-  A four-legged robot dog inspired by Spot and SpotMicro, fully redesigned with new servos and mechanics.
 
 Former projects:
 
@@ -45,6 +49,9 @@ Former projects:
 
 - **[“noname” – SLAM Test Platform](https://github.com/wggRobotic/Team-Docs/wiki/7.-SLAM-Test-Platform-%E2%80%93-%22noname%22)**  
   Mobile base for testing sensors like LIDAR, depth cameras and AI vision for autonomous navigation.
+
+- **[Idefix – Quadruped Robo Dog](https://github.com/wggRobotic/Team-Docs/wiki/5.-Idefix-%E2%80%93-Quadruped-Robo-Dog)**  
+  A four-legged robot dog inspired by Spot and SpotMicro, fully redesigned with new servos and mechanics.
 
 - **Further platforms**  
   We also experiment with additional robots and demo platforms in cooperation with universities and partners. 
