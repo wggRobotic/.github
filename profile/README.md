@@ -36,8 +36,7 @@ Our current projects:
   We are building our own version of the open-source [Open Duck Mini](https://github.com/apirrone/Open_Duck_Mini), a small bipedal robot inspired by Disney's BDX droids. The project is a hands-on introduction to legged locomotion, servo control and walking policies trained with reinforcement learning, which makes it a great starting point for new team members.
 
   
-<img width="60%" src="https://github.com/user-attachments/assets/eabf349b-0abf-4c07-9f11-6a9416868937" />
-
+<img width="60%" src="https://github.com/user-attachments/assets/25b9e730-7b30-41df-825a-029447bd3144" />
 <img width="100%" src="https://github.com/user-attachments/assets/a2da6082-a940-4a21-82be-dac9989af3e5" />
 
 
