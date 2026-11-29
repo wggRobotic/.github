@@ -29,7 +29,7 @@ Our current projects:
 - **[QUAC - Crawler](https://github.com/wggRobotic/Team-Docs/wiki/4.-Quac-%E2%80%93-All-Terrain-Crawler)** <br>
   Quac (Quad-Wheel All-Terrain Crawler) is our all-terrain robot platform for the RoboCup RMRC league. We participated with this robot at **RoboCup 2026 Incheon**.
 
-- **[Pluto - Rescue Quadruped](LINK)** <br>
+- **[Pluto - Rescue Quadruped](https://github.com/wggRobotic/Team-Docs/wiki/Pluto-%E2%80%93-Rescue-Quadruped)** <br>
   Pluto is our new quadruped robot for rescue scenarios, developed as part of the **Vision-Ing21** student engineering competition 2026/2027. Drawing on the experience gained with Idefix, we are comparing two joint drive concepts (gear actuator and capstan drive) and two control approaches: reinforcement learning in NVIDIA Isaac Sim and model predictive control (MPC). In the long term, Pluto is intended for use in RoboCup Rescue.
 
 - **[Open Duck Mini - Bipedal Robot](LINK)** <br>
